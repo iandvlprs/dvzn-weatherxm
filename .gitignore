@@ -1,0 +1,8 @@
+/dev-doc/
+/RULES.md
+.env
+.env.*
+.obsidian/
+.DS_Store
+*.db
+*.csv
